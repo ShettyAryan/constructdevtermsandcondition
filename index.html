@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy & Terms | ConstructDev</title>
+  <meta name="description" content="ConstructDev Privacy Policy, Terms & Conditions, and Data Deletion Request information." />
+  <meta name="theme-color" content="#1b4bce" />
+  <link rel="icon" href="https://www.constructdev.in/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Dots&family=Roboto+Mono:wght@400;500;700&family=Roboto+Flex:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --color-primary: #1b4bce;
+      --color-primary-hover: #1640b8;
+      --color-primary-light: #2563eb;
+      --color-bg: #0a0a0a;
+      --color-bg-elevated: #0f0f0f;
+      --color-bg-card: #141414;
+      --color-bg-card-hover: #1a1a1a;
+      --color-border: #252525;
+      --color-text: #f0f4fd;
+      --color-text-muted: #b3b3b2;
+      --color-text-subtle: #676665;
+      --font-display: "Zen Dots", sans-serif;
+      --font-mono: "Roboto Mono", monospace;
+      --font-body: "Roboto Flex", sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 5.5rem;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--color-primary-light);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--color-text);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Header */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(10, 10, 10, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      gap: 1.5rem;
+    }
+
+    .logo-link {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--color-text);
+    }
+
+    .logo-link:hover {
+      color: var(--color-text);
+    }
+
+    .logo-link img {
+      height: 36px;
+      width: auto;
+    }
+
+    .logo-text {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      letter-spacing: 0.02em;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 1.25rem;
+    }
+
+    .nav a {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-text-muted);
+    }
+
+    .nav a:hover {
+      color: var(--color-primary);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 8rem 0 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 600px;
+      height: 400px;
+      background: radial-gradient(ellipse, rgba(27, 75, 206, 0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-label {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--color-primary);
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 5vw, 2.75rem);
+      line-height: 1.3;
+      margin-bottom: 1rem;
+      background: linear-gradient(90deg, var(--color-text) 0%, var(--color-primary-light) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-meta {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--color-text-muted);
+    }
+
+    /* Section */
+    .section {
+      padding: 3.5rem 0;
+      border-top: 1px solid var(--color-border);
+    }
+
+    .section-header {
+      margin-bottom: 2.5rem;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--color-primary);
+      background: rgba(27, 75, 206, 0.12);
+      border: 1px solid rgba(27, 75, 206, 0.25);
+      padding: 0.35rem 0.75rem;
+      border-radius: 4px;
+      margin-bottom: 1rem;
+    }
+
+    .section-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      line-height: 1.3;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-header p {
+      color: var(--color-text-muted);
+      max-width: 640px;
+    }
+
+    .effective-date {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--color-text-subtle);
+      margin-top: 0.5rem;
+    }
+
+    /* Policy blocks */
+    .policy-block {
+      background: var(--color-bg-card);
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      padding: 1.75rem;
+      margin-bottom: 1.25rem;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .policy-block:hover {
+      border-color: rgba(27, 75, 206, 0.3);
+      background: var(--color-bg-card-hover);
+    }
+
+    .policy-block h3 {
+      font-family: var(--font-mono);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--color-text);
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+
+    .policy-block h3 .num {
+      color: var(--color-primary);
+      font-size: 0.8rem;
+      min-width: 1.5rem;
+    }
+
+    .policy-block p {
+      color: var(--color-text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .policy-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-block ul {
+      list-style: none;
+      padding: 0;
+      margin: 0.5rem 0 0;
+    }
+
+    .policy-block ul li {
+      position: relative;
+      padding-left: 1.25rem;
+      color: var(--color-text-muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .policy-block ul li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.65em;
+      width: 6px;
+      height: 6px;
+      background: var(--color-primary);
+      border-radius: 50%;
+    }
+
+    /* Intro card */
+    .intro-card {
+      background: linear-gradient(135deg, rgba(27, 75, 206, 0.08) 0%, rgba(20, 20, 20, 1) 60%);
+      border: 1px solid rgba(27, 75, 206, 0.2);
+      border-radius: 8px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .intro-card p {
+      color: var(--color-text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .intro-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Terms list */
+    .terms-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .terms-list li {
+      position: relative;
+      padding: 0.85rem 0 0.85rem 1.5rem;
+      border-bottom: 1px solid var(--color-border);
+      color: var(--color-text-muted);
+    }
+
+    .terms-list li:last-child {
+      border-bottom: none;
+    }
+
+    .terms-list li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--color-primary);
+      font-family: var(--font-mono);
+    }
+
+    /* Deletion steps */
+    .deletion-steps {
+      display: grid;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+
+    .step-card {
+      background: var(--color-bg-elevated);
+      border: 1px solid var(--color-border);
+      border-left: 3px solid var(--color-primary);
+      border-radius: 0 8px 8px 0;
+      padding: 1.25rem 1.5rem;
+    }
+
+    .step-card .label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--color-primary);
+      margin-bottom: 0.35rem;
+    }
+
+    .step-card .value {
+      color: var(--color-text);
+      font-size: 0.95rem;
+    }
+
+    .step-card .value a {
+      word-break: break-all;
+    }
+
+    /* Contact grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .contact-item {
+      background: var(--color-bg-card);
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      padding: 1.5rem;
+    }
+
+    .contact-item .label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--color-text-subtle);
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-item .value {
+      color: var(--color-text);
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--color-border);
+      padding: 2.5rem 0;
+      margin-top: 2rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .footer-copy {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--color-text-subtle);
+    }
+
+    .footer-link {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--color-text-muted);
+    }
+
+    .accent-line {
+      height: 3px;
+      width: 60px;
+      background: linear-gradient(90deg, var(--color-primary), var(--color-primary-light));
+      border-radius: 2px;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Mobile nav toggle */
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--color-border);
+      color: var(--color-text);
+      padding: 0.4rem 0.6rem;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+    }
+
+    @media (max-width: 768px) {
+      .nav-toggle {
+        display: block;
+      }
+
+      .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background: rgba(10, 10, 10, 0.97);
+        border-bottom: 1px solid var(--color-border);
+        padding: 1rem 1.5rem;
+        gap: 0.75rem;
+      }
+
+      .nav.open {
+        display: flex;
+      }
+
+      .header-inner {
+        position: relative;
+        flex-wrap: wrap;
+      }
+
+      .hero {
+        padding-top: 7rem;
+      }
+
+      .policy-block {
+        padding: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="https://www.constructdev.in" class="logo-link" target="_blank" rel="noopener noreferrer">
+        <img src="https://res.cloudinary.com/dsvgadc5d/image/upload/v1768481706/CD_logo_ultra_clear_sputsh.png" alt="ConstructDev logo" />
+        <span class="logo-text">ConstructDev</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="nav" id="main-nav">
+        <a href="#privacy-policy">Privacy Policy</a>
+        <a href="#terms">Terms &amp; Conditions</a>
+        <a href="#data-deletion">Data Deletion</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="hero-label">Legal &amp; Compliance</p>
+        <h1>Privacy Policy &amp; Terms</h1>
+        <p class="hero-meta">Effective Date: July 21, 2026</p>
+      </div>
+    </section>
+
+    <!-- Privacy Policy -->
+    <section class="section" id="privacy-policy">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Document 01</span>
+          <h2>Privacy Policy</h2>
+          <p class="effective-date">Effective Date: July 21, 2026</p>
+        </div>
+
+        <div class="accent-line"></div>
+
+        <div class="intro-card">
+          <p>ConstructDev ("ConstructDev", "Company", "we", "our", or "us") is committed to protecting the privacy and security of the information shared with us. This Privacy Policy explains how we collect, use, store, disclose, and protect information when you interact with our websites, applications, AI-powered services, and WhatsApp Business chatbot.</p>
+          <p>By using our services, you agree to the practices described in this Privacy Policy.</p>
+        </div>
+
+        <div class="policy-block">
+          <h3><span class="num">01</span> Information We Collect</h3>
+          <p>We may collect information that you voluntarily provide, including:</p>
+          <ul>
+            <li>Name</li>
+            <li>Email address</li>
+            <li>Phone number</li>
+            <li>Company name</li>
+            <li>Information submitted through enquiry forms</li>
+            <li>Files or documents shared with us</li>
+          </ul>
+          <p style="margin-top: 1rem;">When you communicate with our WhatsApp Business chatbot, we may collect:</p>
+          <ul>
+            <li>WhatsApp phone number</li>
+            <li>Messages you send</li>
+            <li>Media files shared</li>
+            <li>Message timestamps</li>
+            <li>Conversation history</li>
+          </ul>
+          <p style="margin-top: 1rem;">We may also collect technical information including:</p>
+          <ul>
+            <li>IP address</li>
+            <li>Browser type</li>
+            <li>Device information</li>
+            <li>Operating system</li>
+            <li>Usage analytics</li>
+            <li>Cookies where applicable</li>
+          </ul>
+        </div>
+
+        <div class="policy-block">
+          <h3><span class="num">02</span> How We Use Your Information</h3>
+          <p>We use your information to:</p>
+          <ul>
+            <li>Respond to enquiries</li>
+            <li>Provide our AI-powered services</li>
+            <li>Generate automated responses</li>
+            <li>Improve our products and customer experience</li>
+            <li>Provide technical support</li>
+            <li>Maintain service security</li>
+            <li>Prevent fraud and abuse</li>
+            <li>Comply with applicable legal obligations</li>
+          </ul>
+        </div>
+
+        <div class="policy-block">
+          <h3><span class="num">03</span> AI Processing</h3>
+          <p>Some services offered by ConstructDev use Artificial Intelligence to generate responses or automate workflows.</p>
+          <p>Information you provide may be securely processed using trusted AI service providers solely for delivering requested functionality.</p>
+          <p>ConstructDev does not intentionally use customer conversations to train publicly available AI models.</p>
+        </div>
+
+        <div class="policy-block">
+          <h3><span class="num">04</span> Third-Party Services</h3>
+          <p>To operate our services, we may use trusted third-party providers including:</p>
+          <ul>
+            <li>Meta Platforms (WhatsApp Business Platform)</li>
+            <li>OpenAI</li>
+            <li>Google AI (Gemini)</li>
+            <li>OpenRouter</li>
+            <li>Railway</li>
+            <li>Vercel</li>
+            <li>Cloudinary</li>
+            <li>Razorpay</li>
+            <li>Stripe</li>
+            <li>Other infrastructure providers as required</li>
+          </ul>
+          <p style="margin-top: 1rem;">These providers process data only as necessary to provide their respective services.</p>
+        </div>
+
+        <div class="policy-block">
+          <h3><span class="num">05</span> Data Storage</h3>
+          <p>Information may be securely stored in cloud databases and infrastructure operated by ConstructDev or trusted third-party providers.</p>
+          <p>We retain information only for as long as necessary to:</p>
+          <ul>
+            <li>Deliver our services</li>
+            <li>Meet legal obligations</li>
+            <li>Resolve disputes</li>
+            <li>Improve service quality</li>
+          </ul>
+        </div>
+
+        <div class="policy-block">
+          <h3><span class="num">06</span> Information Sharing</h3>
+          <p>ConstructDev does not sell personal information.</p>
+          <p>Information may only be shared:</p>
+          <ul>
+            <li>With service providers supporting our infrastructure</li>
+            <li>When required by applicable law</li>
+            <li>To protect legal rights</li>
+            <li>During mergers or business restructuring</li>
+          </ul>
+        </div>
+
+        <div class="policy-block">
+          <h3><span class="num">07</span> Security</h3>
+          <p>We implement commercially reasonable administrative, technical, and organizational safeguards to protect information from unauthorized access, disclosure, alteration, or destruction.</p>
+          <p>However, no internet transmission or electronic storage method is completely secure.</p>
+        </div>
+
+        <div class="policy-block">
+          <h3><span class="num">08</span> Your Rights</h3>
+          <p>Subject to applicable laws, you may request:</p>
+          <ul>
+            <li>Access to your information</li>
+            <li>Correction of inaccurate information</li>
+            <li>Deletion of stored information</li>
+            <li>Withdrawal of consent where applicable</li>
+          </ul>
+          <p style="margin-top: 1rem;">Requests may be submitted using the contact information below.</p>
+        </div>
+
+        <div class="policy-block">
+          <h3><span class="num">09</span> Cookies</h3>
+          <p>Our websites may use cookies to:</p>
+          <ul>
+            <li>Improve functionality</li>
+            <li>Analyze website traffic</li>
+            <li>Remember user preferences</li>
+            <li>Enhance user experience</li>
+          </ul>
+          <p style="margin-top: 1rem;">You may disable cookies through your browser settings.</p>
+        </div>
+
+        <div class="policy-block">
+          <h3><span class="num">10</span> Children's Privacy</h3>
+          <p>Our services are not intended for children under the age required by applicable law, and we do not knowingly collect personal information from them.</p>
+        </div>
+
+        <div class="policy-block">
+          <h3><span class="num">11</span> Changes to this Policy</h3>
+          <p>We may update this Privacy Policy periodically.</p>
+          <p>The latest version will always be available on this page with the updated effective date.</p>
+        </div>
+
+        <div class="policy-block">
+          <h3><span class="num">12</span> Contact</h3>
+          <p><strong style="color: var(--color-text);">ConstructDev</strong></p>
+          <p>Website: <a href="https://constructdev.in" target="_blank" rel="noopener noreferrer">https://constructdev.in</a></p>
+          <p>Email: <a href="mailto:constructdevagency@gmail.com">constructdevagency@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Terms & Conditions -->
+    <section class="section" id="terms">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Document 02</span>
+          <h2>Terms &amp; Conditions</h2>
+          <p class="effective-date">Effective Date: July 21, 2026</p>
+        </div>
+
+        <div class="accent-line"></div>
+
+        <div class="intro-card">
+          <p>By accessing ConstructDev's services, websites, AI systems, or WhatsApp Business chatbot, you agree to these Terms.</p>
+        </div>
+
+        <div class="policy-block">
+          <h3>Terms of Use</h3>
+          <p>Users agree to:</p>
+          <ul class="terms-list">
+            <li>Provide accurate information.</li>
+            <li>Use the services only for lawful purposes.</li>
+            <li>Not misuse, reverse engineer, disrupt, or interfere with the services.</li>
+            <li>Not submit malicious, illegal, or harmful content.</li>
+          </ul>
+        </div>
+
+        <div class="policy-block">
+          <p>ConstructDev provides AI-generated responses for informational and business assistance purposes.</p>
+          <p>While we strive for accuracy, AI-generated responses may occasionally contain inaccuracies. Users should independently verify important information before relying upon it.</p>
+          <p>ConstructDev reserves the right to suspend or terminate access where misuse or abuse is detected.</p>
+          <p>These Terms shall be governed by the laws of India.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Data Deletion -->
+    <section class="section" id="data-deletion">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Document 03</span>
+          <h2>Data Deletion</h2>
+          <p>Request Deletion of Your Data</p>
+        </div>
+
+        <div class="accent-line"></div>
+
+        <div class="intro-card">
+          <p>Users may request deletion of information associated with ConstructDev services.</p>
+        </div>
+
+        <p style="color: var(--color-text-muted); margin-bottom: 0.5rem;">To submit a request:</p>
+
+        <div class="deletion-steps">
+          <div class="step-card">
+            <div class="label">Email</div>
+            <div class="value"><a href="mailto:constructdevagency@gmail.com">constructdevagency@gmail.com</a></div>
+          </div>
+          <div class="step-card">
+            <div class="label">Subject</div>
+            <div class="value">Data Deletion Request</div>
+          </div>
+        </div>
+
+        <div class="policy-block">
+          <h3>Please include</h3>
+          <ul>
+            <li>Your name</li>
+            <li>WhatsApp phone number</li>
+            <li>Email address (if applicable)</li>
+            <li>Description of your request</li>
+          </ul>
+        </div>
+
+        <div class="policy-block">
+          <p>After verifying your identity, ConstructDev will process eligible requests within a reasonable timeframe in accordance with applicable laws.</p>
+          <p>Certain information may be retained where required by law or to resolve disputes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get in Touch</span>
+          <h2>Contact</h2>
+        </div>
+
+        <div class="accent-line"></div>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="label">Company</div>
+            <div class="value">ConstructDev</div>
+          </div>
+          <div class="contact-item">
+            <div class="label">Email</div>
+            <div class="value"><a href="mailto:constructdevagency@gmail.com">constructdevagency@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="label">Website</div>
+            <div class="value"><a href="https://constructdev.in" target="_blank" rel="noopener noreferrer">https://constructdev.in</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="label">Business Hours</div>
+            <div class="value">Monday – Friday<br />9:00 AM – 6:00 PM IST</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-copy">&copy; 2026 ConstructDev. All rights reserved.</p>
+        <a href="https://www.constructdev.in" class="footer-link" target="_blank" rel="noopener noreferrer">constructdev.in</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const nav = document.getElementById("main-nav");
+
+    toggle.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", isOpen);
+    });
+
+    nav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
+</body>
+</html>
